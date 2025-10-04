@@ -1,0 +1,223 @@
+@font-face {
+  font-family: apple;
+  src: url(./sf-pro-text_semibold.woff2);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+#container {
+  width: 100%;
+
+  background: #f5f5f7;
+}
+
+#navbar {
+  width: 100%;
+  height: 50px;
+  background-color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  position: fixed;
+}
+
+#navbar a {
+  color: black;
+  text-decoration: none;
+  font-size: 18px;
+  padding: 5px 8px;
+}
+
+.center1 {
+  text-align: center;
+
+  padding: 40px;
+  padding-top: 5%;
+  color: #fff;
+  background-image: url(https://www.apple.com/v/home/ch/images/heroes/iphone-17-pro/hero_iphone_17_pro__bknyzxfk2agi_large.jpg);
+  background-size: cover;
+  background-position: center;
+  height: 87vh;
+}
+
+.center1 h2 {
+  padding-top: 15px;
+  font-family: apple;
+  font-size: 50px;
+  font-weight: 500;
+}
+
+.center1 h5 {
+  font-size: 28px;
+  font-weight: 100;
+}
+
+.btn-cotainer {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding-top: 15px;
+}
+
+.btn-cotainer #btn-1 {
+  padding: 10px 18px;
+  border-radius: 50px;
+  font-size: 15px;
+  background-color: #0077ed;
+  font-family: apple;
+  color: #fff;
+  border: none;
+}
+.btn-cotainer #btn-2 {
+  background-color: #000;
+  color: #0077ed;
+  border: 1px solid #0077ed;
+  padding: 10px 18px;
+  border-radius: 50px;
+  font-size: 15px;
+}
+
+.btn-cotainer #btn-2:hover {
+  background-color: #0077ed;
+  color: #fff;
+}
+
+.center2 {
+  text-align: center;
+  padding: 40px;
+  color: #000;
+
+  height: 80vh;
+  background-image: url(https://www.apple.com/v/home/ch/images/heroes/iphone-air/hero_iphone_air__0gxyavihpiqu_large_2x.jpg);
+  background-position: center;
+  background-size: cover;
+}
+
+.center2 h2 {
+  font-family: apple;
+  font-size: 50px;
+  font-weight: 500;
+}
+
+.center2 h5 {
+  width: 24%;
+  text-align: center;
+  margin-left: 37%;
+  font-size: 28px;
+  font-weight: 100;
+}
+.btn-cotainer #btn-3 {
+  background-color: #fff;
+  color: #0077ed;
+  border: 1px solid #0077ed;
+  padding: 10px 18px;
+  border-radius: 50px;
+  font-size: 15px;
+}
+.btn-cotainer #btn-3:hover {
+  background-color: #0077ed;
+  color: #fff;
+}
+
+.btm-container {
+  height: 100%;
+  width: 100%;
+  background-color: #fff;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px 0;
+  text-align: center;
+}
+
+.btm-container h2 {
+  padding-top: 5%;
+  font-family: apple;
+  font-size: 50px;
+  font-weight: 500;
+}
+.btm-container h5 {
+  text-align: center;
+
+  font-size: 20px;
+  font-weight: 100;
+}
+
+.btm-container #box1 {
+  background-image: url(https://www.apple.com/v/home/ch/images/promos/iphone-17/promo_iphone_17__bhofuohbsu3m_large.jpg);
+  height: 75vh;
+  width: 49%;
+  background-position: center;
+  background-size: cover;
+}
+.btm-container #box2 {
+  background-image: url(https://www.apple.com/v/home/ch/images/promos/airpods-pro-3/promo_airpodspro_3__f6xmza7bglei_large.jpg);
+  background-position: center;
+  background-size: cover;
+
+  height: 75vh;
+  width: 49%;
+  /* background-color: blue; */
+}
+.btm-container #box3 {
+  background-image: url(https://www.apple.com/in/home/images/promos/apple-watch-series-11/promo_apple_watch_series_11__b63hxviqvonm_large.jpg);
+  background-position: center;
+  background-size: cover;
+  height: 75vh;
+  width: 49%;
+  /* background-color: green; */
+}
+.btm-container #box4 {
+  background-image: url(https://www.apple.com/in/home/images/promos/apple-watch-se-3/promo_apple_watch_se_3__fz5y29qx5mmy_large.jpg);
+  background-position: center;
+  background-size: cover;
+  height: 75vh;
+  width: 49%;
+  padding-top: 21%;
+}
+.btm-container #box5 {
+  background-image: url(https://www.apple.com/in/home/images/promos/apple-watch-ultra-3/promo_apple_watch_ultra3__bwvslhbxx99e_large.jpg);
+  background-position: center;
+  background-size: cover;
+  height: 75vh;
+  width: 49%;
+}
+
+#box5 h2 {
+  font-size: 30px;
+  font-weight: 500;
+  color: #fff;
+}
+
+.btm-container #ultra{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-weight: 400;
+  font-size: 30px;
+
+}
+
+
+#box5 h5 {
+  color: #fff;
+}
+.btm-container #box6 {
+  background-image: url(https://www.apple.com/v/home/ch/images/promos/iphone-tradein/promo_iphone_tradein__bugw15ka691e_large.jpg);
+  background-position: center;
+  background-size: cover;
+  height: 75vh;
+  width: 49%;
+  background-color: blanchedalmond;
+}
